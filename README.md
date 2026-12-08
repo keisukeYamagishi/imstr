@@ -92,7 +92,7 @@ Complete
 When executed, it is written in index.html.
 Here is the file at run time
 
-<img width="542" alt="Screen Shot 2022-03-25 at 18 47 07" src="https://user-images.githubusercontent.com/5553852/160096881-5c616c23-c791-4d9d-9717-afc6ca0d8f3a.png">
+<img width="542" alt="スクリーンショット 2026-12-08 21 29 27" src="https://github.com/user-attachments/assets/4ecd3dac-105f-4321-a25d-4c5c6aacfed1" />
 
 create html
 
