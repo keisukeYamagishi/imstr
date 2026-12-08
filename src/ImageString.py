@@ -31,11 +31,7 @@ class ImageString:
         write_html.close()
 
     def hex_s(self,hex_s):
-        hexNumber = hex(hex_s)
-        strings = format(hexNumber)
-        split_str = strings.split('x')
-        split = split_str[1]
-        return split
+        return format(hex_s, '02x')
 
     def emurateColor(self,wid_num, hei_num,image):
         self.b = image[wid_num,hei_num,0]
