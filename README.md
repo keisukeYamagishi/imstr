@@ -3,9 +3,10 @@
 ### OverView
 
 [![](https://img.shields.io/badge/lang-python3-red)](https://www.python.org/doc/)
-[![](https://img.shields.io/apm/l/vim-mode.svg)](https://github.com/keisukeYamagishi/ImageToStr/blob/master/LICENSE)
 
 Convert take in photos into character strings and display at character strings.
+
+[Sample page](https://soft-river-f2bb.jam330257.workers.dev/)
 
 ## Supported python3.*
 
