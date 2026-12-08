@@ -96,4 +96,4 @@ Here is the file at run time
 
 create html
 
-[Demo page](https://shichimitoucarashi.herokuapp.com/imstr)
+[Demo page](https://soft-river-f2bb.jam330257.workers.dev/)
